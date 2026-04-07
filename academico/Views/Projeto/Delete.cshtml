@@ -1,0 +1,25 @@
+﻿@model academico.Models.Projeto
+
+@{
+    ViewData["Title"] = "Exclusão de Projeto";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<h3>Confirma a exclusão deste projeto?</h3>
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Nome)</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Nome)</dd>
+        
+        <dt class="col-sm-2">@Html.DisplayNameFor(model => model.Sigla)</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Sigla)</dd>
+    </dl>
+    
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="ProjetoId" />
+        <input type="submit" value="Deletar" class="btn btn-danger" /> |
+        <a asp-action="Index">Retornar para a lista</a>
+    </form>
+</div>
